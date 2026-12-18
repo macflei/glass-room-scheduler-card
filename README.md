@@ -39,7 +39,7 @@ Die Integration **[scheduler-component](https://github.com)** muss in Home Assis
    * Füge bei **Repository** genau den Pfad `https://github.com/macflei/glassroom--scheduler-card` ein.
    * Wähle bei **Typ / Kategorie** den Punkt **Dashboard** aus.
    * Klicke auf **Hinzufügen** und schließe das Fenster wieder.
-5. Tippe nun oben in die HACS-Suchleiste **Glass Scheduler Card** ein und klicke auf den Eintrag.
+5. Tippe nun oben in die HACS-Suchleiste **Glass Room Scheduler Card** ein und klicke auf den Eintrag.
 6. Klicke unten rechts auf **Herunterladen** und bestätige das Pop-up erneut mit **Herunterladen**.
 7. Lade dein Home Assistant im Browser einmal komplett neu (am PC mit **`Strg + F5`**, am Tablet/Handy die App einmal komplett schließen und neu öffnen).
 
