@@ -27,12 +27,18 @@ Die Karte nutzt die bewährte Home-Assistant-Integration **[scheduler-component]
 Die Integration **[scheduler-component](https://github.com)** muss in Home Assistant installiert und eingerichtet sein.
 
 ### 2. Karte installieren
-1. Lade die Datei `glass-room-scheduler-card.js` in dein Home-Assistant-Verzeichnis `/config/www/` hoch.
-2. Öffne in Home Assistant **Einstellungen → Dashboards → Ressourcen** (über das Drei-Punkte-Menü oben rechts).
-3. Klicke auf **Ressource hinzufügen**:
-   * **URL:** `/local/glass-room-scheduler-card.js`
-   * **Ressourcentyp:** `JavaScript-Modul`
-4. Lade deinen Browser einmal hart neu (`Strg + F5` bzw. `Cmd + Shift + R`).
+## 🚀 Installation der Karte über HACS (empfohlen)
+
+1. Kopiere diesen Repository-Pfad `https://github.com/macflei/glass-room-scheduler-card`
+2. Öffne in deinem Home Assistant links in der Seitenleiste **HACS**.
+3. Klicke oben rechts auf die **drei Punkte (`⋮`)** und wähle **Benutzerdefinierte Repositories**.
+4. Im Pop-up-Fenster:
+   * Füge bei **Repository** genau den Pfad `https://github.com/macflei/glassroom--scheduler-card` ein.
+   * Wähle bei **Typ / Kategorie** den Punkt **Dashboard** aus.
+   * Klicke auf **Hinzufügen** und schließe das Fenster wieder.
+5. Tippe nun oben in die HACS-Suchleiste **Glass Scheduler Card** ein und klicke auf den Eintrag.
+6. Klicke unten rechts auf **Herunterladen** und bestätige das Pop-up erneut mit **Herunterladen**.
+7. Lade dein Home Assistant im Browser einmal komplett neu (am PC mit **`Strg + F5`**, am Tablet/Handy die App einmal komplett schließen und neu öffnen).
 
 ---
 
