@@ -23,8 +23,11 @@ Die Karte nutzt die bewährte Home-Assistant-Integration **[scheduler-component]
 
 ## 📦 Voraussetzungen & Installation
 
+---
 ### 1. Voraussetzung
 Die Integration **[scheduler-component](https://github.com)** muss in Home Assistant installiert und eingerichtet sein.
+
+---
 
 ### 2. Karte installieren
 ## 🚀 Installation der Karte über HACS (empfohlen)
